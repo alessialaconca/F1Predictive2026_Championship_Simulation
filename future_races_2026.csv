@@ -1,0 +1,177 @@
+driverId,driverCode,givenName,familyName,constructorId,constructorName,grid,race_points,status,finish_position,is_race_winner,delta_to_pole,championship_points,championship_position,season_wins_before_race,Year,Round,EventName,EventDate
+antonelli,ANT,Andrea Kimi,Antonelli,mercedes,Mercedes,,,Unknown,,0,,292,1,8,2026,15,Azerbaijan Grand Prix,2026-09-27
+russell,RUS,George,Russell,mercedes,Mercedes,,,Unknown,,0,,211,2,2,2026,15,Azerbaijan Grand Prix,2026-09-27
+hamilton,HAM,Lewis,Hamilton,ferrari,Ferrari,,,Unknown,,0,,191,3,1,2026,15,Azerbaijan Grand Prix,2026-09-27
+norris,NOR,Lando,Norris,mclaren,McLaren,,,Unknown,,0,,186,4,2,2026,15,Azerbaijan Grand Prix,2026-09-27
+leclerc,LEC,Charles,Leclerc,ferrari,Ferrari,,,Unknown,,0,,167,5,1,2026,15,Azerbaijan Grand Prix,2026-09-27
+max_verstappen,VER,Max,Verstappen,red_bull,Red Bull,,,Unknown,,0,,145,6,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+piastri,PIA,Oscar,Piastri,mclaren,McLaren,,,Unknown,,0,,120,7,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+hadjar,HAD,Isack,Hadjar,red_bull,Red Bull,,,Unknown,,0,,71,8,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+lawson,LAW,Liam,Lawson,rb,RB F1 Team,,,Unknown,,0,,59,9,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+gasly,GAS,Pierre,Gasly,alpine,Alpine F1 Team,,,Unknown,,0,,41,10,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+arvid_lindblad,LIN,Arvid,Lindblad,rb,RB F1 Team,,,Unknown,,0,,31,11,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+colapinto,COL,Franco,Colapinto,alpine,Alpine F1 Team,,,Unknown,,0,,27,12,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+bearman,BEA,Oliver,Bearman,haas,Haas F1 Team,,,Unknown,,0,,18,13,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+bortoleto,BOR,Gabriel,Bortoleto,audi,Audi,,,Unknown,,0,,12,14,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+hulkenberg,HUL,Nico,Hülkenberg,audi,Audi,,,Unknown,,0,,7,15,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+sainz,SAI,Carlos,Sainz,williams,Williams,,,Unknown,,0,,7,16,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+albon,ALB,Alexander,Albon,williams,Williams,,,Unknown,,0,,6,17,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+ocon,OCO,Esteban,Ocon,haas,Haas F1 Team,,,Unknown,,0,,3,18,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+alonso,ALO,Fernando,Alonso,aston_martin,Aston Martin,,,Unknown,,0,,3,19,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+perez,PER,Sergio,Pérez,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,20,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+bottas,BOT,Valtteri,Bottas,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,21,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+stroll,STR,Lance,Stroll,aston_martin,Aston Martin,,,Unknown,,0,,0,22,0,2026,15,Azerbaijan Grand Prix,2026-09-27
+antonelli,ANT,Andrea Kimi,Antonelli,mercedes,Mercedes,,,Unknown,,0,,292,1,8,2026,16,Singapore Grand Prix,2026-10-11
+russell,RUS,George,Russell,mercedes,Mercedes,,,Unknown,,0,,211,2,2,2026,16,Singapore Grand Prix,2026-10-11
+hamilton,HAM,Lewis,Hamilton,ferrari,Ferrari,,,Unknown,,0,,191,3,1,2026,16,Singapore Grand Prix,2026-10-11
+norris,NOR,Lando,Norris,mclaren,McLaren,,,Unknown,,0,,186,4,2,2026,16,Singapore Grand Prix,2026-10-11
+leclerc,LEC,Charles,Leclerc,ferrari,Ferrari,,,Unknown,,0,,167,5,1,2026,16,Singapore Grand Prix,2026-10-11
+max_verstappen,VER,Max,Verstappen,red_bull,Red Bull,,,Unknown,,0,,145,6,0,2026,16,Singapore Grand Prix,2026-10-11
+piastri,PIA,Oscar,Piastri,mclaren,McLaren,,,Unknown,,0,,120,7,0,2026,16,Singapore Grand Prix,2026-10-11
+hadjar,HAD,Isack,Hadjar,red_bull,Red Bull,,,Unknown,,0,,71,8,0,2026,16,Singapore Grand Prix,2026-10-11
+lawson,LAW,Liam,Lawson,rb,RB F1 Team,,,Unknown,,0,,59,9,0,2026,16,Singapore Grand Prix,2026-10-11
+gasly,GAS,Pierre,Gasly,alpine,Alpine F1 Team,,,Unknown,,0,,41,10,0,2026,16,Singapore Grand Prix,2026-10-11
+arvid_lindblad,LIN,Arvid,Lindblad,rb,RB F1 Team,,,Unknown,,0,,31,11,0,2026,16,Singapore Grand Prix,2026-10-11
+colapinto,COL,Franco,Colapinto,alpine,Alpine F1 Team,,,Unknown,,0,,27,12,0,2026,16,Singapore Grand Prix,2026-10-11
+bearman,BEA,Oliver,Bearman,haas,Haas F1 Team,,,Unknown,,0,,18,13,0,2026,16,Singapore Grand Prix,2026-10-11
+bortoleto,BOR,Gabriel,Bortoleto,audi,Audi,,,Unknown,,0,,12,14,0,2026,16,Singapore Grand Prix,2026-10-11
+hulkenberg,HUL,Nico,Hülkenberg,audi,Audi,,,Unknown,,0,,7,15,0,2026,16,Singapore Grand Prix,2026-10-11
+sainz,SAI,Carlos,Sainz,williams,Williams,,,Unknown,,0,,7,16,0,2026,16,Singapore Grand Prix,2026-10-11
+albon,ALB,Alexander,Albon,williams,Williams,,,Unknown,,0,,6,17,0,2026,16,Singapore Grand Prix,2026-10-11
+ocon,OCO,Esteban,Ocon,haas,Haas F1 Team,,,Unknown,,0,,3,18,0,2026,16,Singapore Grand Prix,2026-10-11
+alonso,ALO,Fernando,Alonso,aston_martin,Aston Martin,,,Unknown,,0,,3,19,0,2026,16,Singapore Grand Prix,2026-10-11
+perez,PER,Sergio,Pérez,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,20,0,2026,16,Singapore Grand Prix,2026-10-11
+bottas,BOT,Valtteri,Bottas,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,21,0,2026,16,Singapore Grand Prix,2026-10-11
+stroll,STR,Lance,Stroll,aston_martin,Aston Martin,,,Unknown,,0,,0,22,0,2026,16,Singapore Grand Prix,2026-10-11
+antonelli,ANT,Andrea Kimi,Antonelli,mercedes,Mercedes,,,Unknown,,0,,292,1,8,2026,17,United States Grand Prix,2026-10-25
+russell,RUS,George,Russell,mercedes,Mercedes,,,Unknown,,0,,211,2,2,2026,17,United States Grand Prix,2026-10-25
+hamilton,HAM,Lewis,Hamilton,ferrari,Ferrari,,,Unknown,,0,,191,3,1,2026,17,United States Grand Prix,2026-10-25
+norris,NOR,Lando,Norris,mclaren,McLaren,,,Unknown,,0,,186,4,2,2026,17,United States Grand Prix,2026-10-25
+leclerc,LEC,Charles,Leclerc,ferrari,Ferrari,,,Unknown,,0,,167,5,1,2026,17,United States Grand Prix,2026-10-25
+max_verstappen,VER,Max,Verstappen,red_bull,Red Bull,,,Unknown,,0,,145,6,0,2026,17,United States Grand Prix,2026-10-25
+piastri,PIA,Oscar,Piastri,mclaren,McLaren,,,Unknown,,0,,120,7,0,2026,17,United States Grand Prix,2026-10-25
+hadjar,HAD,Isack,Hadjar,red_bull,Red Bull,,,Unknown,,0,,71,8,0,2026,17,United States Grand Prix,2026-10-25
+lawson,LAW,Liam,Lawson,rb,RB F1 Team,,,Unknown,,0,,59,9,0,2026,17,United States Grand Prix,2026-10-25
+gasly,GAS,Pierre,Gasly,alpine,Alpine F1 Team,,,Unknown,,0,,41,10,0,2026,17,United States Grand Prix,2026-10-25
+arvid_lindblad,LIN,Arvid,Lindblad,rb,RB F1 Team,,,Unknown,,0,,31,11,0,2026,17,United States Grand Prix,2026-10-25
+colapinto,COL,Franco,Colapinto,alpine,Alpine F1 Team,,,Unknown,,0,,27,12,0,2026,17,United States Grand Prix,2026-10-25
+bearman,BEA,Oliver,Bearman,haas,Haas F1 Team,,,Unknown,,0,,18,13,0,2026,17,United States Grand Prix,2026-10-25
+bortoleto,BOR,Gabriel,Bortoleto,audi,Audi,,,Unknown,,0,,12,14,0,2026,17,United States Grand Prix,2026-10-25
+hulkenberg,HUL,Nico,Hülkenberg,audi,Audi,,,Unknown,,0,,7,15,0,2026,17,United States Grand Prix,2026-10-25
+sainz,SAI,Carlos,Sainz,williams,Williams,,,Unknown,,0,,7,16,0,2026,17,United States Grand Prix,2026-10-25
+albon,ALB,Alexander,Albon,williams,Williams,,,Unknown,,0,,6,17,0,2026,17,United States Grand Prix,2026-10-25
+ocon,OCO,Esteban,Ocon,haas,Haas F1 Team,,,Unknown,,0,,3,18,0,2026,17,United States Grand Prix,2026-10-25
+alonso,ALO,Fernando,Alonso,aston_martin,Aston Martin,,,Unknown,,0,,3,19,0,2026,17,United States Grand Prix,2026-10-25
+perez,PER,Sergio,Pérez,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,20,0,2026,17,United States Grand Prix,2026-10-25
+bottas,BOT,Valtteri,Bottas,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,21,0,2026,17,United States Grand Prix,2026-10-25
+stroll,STR,Lance,Stroll,aston_martin,Aston Martin,,,Unknown,,0,,0,22,0,2026,17,United States Grand Prix,2026-10-25
+antonelli,ANT,Andrea Kimi,Antonelli,mercedes,Mercedes,,,Unknown,,0,,292,1,8,2026,18,Mexico City Grand Prix,2026-11-01
+russell,RUS,George,Russell,mercedes,Mercedes,,,Unknown,,0,,211,2,2,2026,18,Mexico City Grand Prix,2026-11-01
+hamilton,HAM,Lewis,Hamilton,ferrari,Ferrari,,,Unknown,,0,,191,3,1,2026,18,Mexico City Grand Prix,2026-11-01
+norris,NOR,Lando,Norris,mclaren,McLaren,,,Unknown,,0,,186,4,2,2026,18,Mexico City Grand Prix,2026-11-01
+leclerc,LEC,Charles,Leclerc,ferrari,Ferrari,,,Unknown,,0,,167,5,1,2026,18,Mexico City Grand Prix,2026-11-01
+max_verstappen,VER,Max,Verstappen,red_bull,Red Bull,,,Unknown,,0,,145,6,0,2026,18,Mexico City Grand Prix,2026-11-01
+piastri,PIA,Oscar,Piastri,mclaren,McLaren,,,Unknown,,0,,120,7,0,2026,18,Mexico City Grand Prix,2026-11-01
+hadjar,HAD,Isack,Hadjar,red_bull,Red Bull,,,Unknown,,0,,71,8,0,2026,18,Mexico City Grand Prix,2026-11-01
+lawson,LAW,Liam,Lawson,rb,RB F1 Team,,,Unknown,,0,,59,9,0,2026,18,Mexico City Grand Prix,2026-11-01
+gasly,GAS,Pierre,Gasly,alpine,Alpine F1 Team,,,Unknown,,0,,41,10,0,2026,18,Mexico City Grand Prix,2026-11-01
+arvid_lindblad,LIN,Arvid,Lindblad,rb,RB F1 Team,,,Unknown,,0,,31,11,0,2026,18,Mexico City Grand Prix,2026-11-01
+colapinto,COL,Franco,Colapinto,alpine,Alpine F1 Team,,,Unknown,,0,,27,12,0,2026,18,Mexico City Grand Prix,2026-11-01
+bearman,BEA,Oliver,Bearman,haas,Haas F1 Team,,,Unknown,,0,,18,13,0,2026,18,Mexico City Grand Prix,2026-11-01
+bortoleto,BOR,Gabriel,Bortoleto,audi,Audi,,,Unknown,,0,,12,14,0,2026,18,Mexico City Grand Prix,2026-11-01
+hulkenberg,HUL,Nico,Hülkenberg,audi,Audi,,,Unknown,,0,,7,15,0,2026,18,Mexico City Grand Prix,2026-11-01
+sainz,SAI,Carlos,Sainz,williams,Williams,,,Unknown,,0,,7,16,0,2026,18,Mexico City Grand Prix,2026-11-01
+albon,ALB,Alexander,Albon,williams,Williams,,,Unknown,,0,,6,17,0,2026,18,Mexico City Grand Prix,2026-11-01
+ocon,OCO,Esteban,Ocon,haas,Haas F1 Team,,,Unknown,,0,,3,18,0,2026,18,Mexico City Grand Prix,2026-11-01
+alonso,ALO,Fernando,Alonso,aston_martin,Aston Martin,,,Unknown,,0,,3,19,0,2026,18,Mexico City Grand Prix,2026-11-01
+perez,PER,Sergio,Pérez,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,20,0,2026,18,Mexico City Grand Prix,2026-11-01
+bottas,BOT,Valtteri,Bottas,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,21,0,2026,18,Mexico City Grand Prix,2026-11-01
+stroll,STR,Lance,Stroll,aston_martin,Aston Martin,,,Unknown,,0,,0,22,0,2026,18,Mexico City Grand Prix,2026-11-01
+antonelli,ANT,Andrea Kimi,Antonelli,mercedes,Mercedes,,,Unknown,,0,,292,1,8,2026,19,São Paulo Grand Prix,2026-11-08
+russell,RUS,George,Russell,mercedes,Mercedes,,,Unknown,,0,,211,2,2,2026,19,São Paulo Grand Prix,2026-11-08
+hamilton,HAM,Lewis,Hamilton,ferrari,Ferrari,,,Unknown,,0,,191,3,1,2026,19,São Paulo Grand Prix,2026-11-08
+norris,NOR,Lando,Norris,mclaren,McLaren,,,Unknown,,0,,186,4,2,2026,19,São Paulo Grand Prix,2026-11-08
+leclerc,LEC,Charles,Leclerc,ferrari,Ferrari,,,Unknown,,0,,167,5,1,2026,19,São Paulo Grand Prix,2026-11-08
+max_verstappen,VER,Max,Verstappen,red_bull,Red Bull,,,Unknown,,0,,145,6,0,2026,19,São Paulo Grand Prix,2026-11-08
+piastri,PIA,Oscar,Piastri,mclaren,McLaren,,,Unknown,,0,,120,7,0,2026,19,São Paulo Grand Prix,2026-11-08
+hadjar,HAD,Isack,Hadjar,red_bull,Red Bull,,,Unknown,,0,,71,8,0,2026,19,São Paulo Grand Prix,2026-11-08
+lawson,LAW,Liam,Lawson,rb,RB F1 Team,,,Unknown,,0,,59,9,0,2026,19,São Paulo Grand Prix,2026-11-08
+gasly,GAS,Pierre,Gasly,alpine,Alpine F1 Team,,,Unknown,,0,,41,10,0,2026,19,São Paulo Grand Prix,2026-11-08
+arvid_lindblad,LIN,Arvid,Lindblad,rb,RB F1 Team,,,Unknown,,0,,31,11,0,2026,19,São Paulo Grand Prix,2026-11-08
+colapinto,COL,Franco,Colapinto,alpine,Alpine F1 Team,,,Unknown,,0,,27,12,0,2026,19,São Paulo Grand Prix,2026-11-08
+bearman,BEA,Oliver,Bearman,haas,Haas F1 Team,,,Unknown,,0,,18,13,0,2026,19,São Paulo Grand Prix,2026-11-08
+bortoleto,BOR,Gabriel,Bortoleto,audi,Audi,,,Unknown,,0,,12,14,0,2026,19,São Paulo Grand Prix,2026-11-08
+hulkenberg,HUL,Nico,Hülkenberg,audi,Audi,,,Unknown,,0,,7,15,0,2026,19,São Paulo Grand Prix,2026-11-08
+sainz,SAI,Carlos,Sainz,williams,Williams,,,Unknown,,0,,7,16,0,2026,19,São Paulo Grand Prix,2026-11-08
+albon,ALB,Alexander,Albon,williams,Williams,,,Unknown,,0,,6,17,0,2026,19,São Paulo Grand Prix,2026-11-08
+ocon,OCO,Esteban,Ocon,haas,Haas F1 Team,,,Unknown,,0,,3,18,0,2026,19,São Paulo Grand Prix,2026-11-08
+alonso,ALO,Fernando,Alonso,aston_martin,Aston Martin,,,Unknown,,0,,3,19,0,2026,19,São Paulo Grand Prix,2026-11-08
+perez,PER,Sergio,Pérez,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,20,0,2026,19,São Paulo Grand Prix,2026-11-08
+bottas,BOT,Valtteri,Bottas,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,21,0,2026,19,São Paulo Grand Prix,2026-11-08
+stroll,STR,Lance,Stroll,aston_martin,Aston Martin,,,Unknown,,0,,0,22,0,2026,19,São Paulo Grand Prix,2026-11-08
+antonelli,ANT,Andrea Kimi,Antonelli,mercedes,Mercedes,,,Unknown,,0,,292,1,8,2026,20,Las Vegas Grand Prix,2026-11-21
+russell,RUS,George,Russell,mercedes,Mercedes,,,Unknown,,0,,211,2,2,2026,20,Las Vegas Grand Prix,2026-11-21
+hamilton,HAM,Lewis,Hamilton,ferrari,Ferrari,,,Unknown,,0,,191,3,1,2026,20,Las Vegas Grand Prix,2026-11-21
+norris,NOR,Lando,Norris,mclaren,McLaren,,,Unknown,,0,,186,4,2,2026,20,Las Vegas Grand Prix,2026-11-21
+leclerc,LEC,Charles,Leclerc,ferrari,Ferrari,,,Unknown,,0,,167,5,1,2026,20,Las Vegas Grand Prix,2026-11-21
+max_verstappen,VER,Max,Verstappen,red_bull,Red Bull,,,Unknown,,0,,145,6,0,2026,20,Las Vegas Grand Prix,2026-11-21
+piastri,PIA,Oscar,Piastri,mclaren,McLaren,,,Unknown,,0,,120,7,0,2026,20,Las Vegas Grand Prix,2026-11-21
+hadjar,HAD,Isack,Hadjar,red_bull,Red Bull,,,Unknown,,0,,71,8,0,2026,20,Las Vegas Grand Prix,2026-11-21
+lawson,LAW,Liam,Lawson,rb,RB F1 Team,,,Unknown,,0,,59,9,0,2026,20,Las Vegas Grand Prix,2026-11-21
+gasly,GAS,Pierre,Gasly,alpine,Alpine F1 Team,,,Unknown,,0,,41,10,0,2026,20,Las Vegas Grand Prix,2026-11-21
+arvid_lindblad,LIN,Arvid,Lindblad,rb,RB F1 Team,,,Unknown,,0,,31,11,0,2026,20,Las Vegas Grand Prix,2026-11-21
+colapinto,COL,Franco,Colapinto,alpine,Alpine F1 Team,,,Unknown,,0,,27,12,0,2026,20,Las Vegas Grand Prix,2026-11-21
+bearman,BEA,Oliver,Bearman,haas,Haas F1 Team,,,Unknown,,0,,18,13,0,2026,20,Las Vegas Grand Prix,2026-11-21
+bortoleto,BOR,Gabriel,Bortoleto,audi,Audi,,,Unknown,,0,,12,14,0,2026,20,Las Vegas Grand Prix,2026-11-21
+hulkenberg,HUL,Nico,Hülkenberg,audi,Audi,,,Unknown,,0,,7,15,0,2026,20,Las Vegas Grand Prix,2026-11-21
+sainz,SAI,Carlos,Sainz,williams,Williams,,,Unknown,,0,,7,16,0,2026,20,Las Vegas Grand Prix,2026-11-21
+albon,ALB,Alexander,Albon,williams,Williams,,,Unknown,,0,,6,17,0,2026,20,Las Vegas Grand Prix,2026-11-21
+ocon,OCO,Esteban,Ocon,haas,Haas F1 Team,,,Unknown,,0,,3,18,0,2026,20,Las Vegas Grand Prix,2026-11-21
+alonso,ALO,Fernando,Alonso,aston_martin,Aston Martin,,,Unknown,,0,,3,19,0,2026,20,Las Vegas Grand Prix,2026-11-21
+perez,PER,Sergio,Pérez,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,20,0,2026,20,Las Vegas Grand Prix,2026-11-21
+bottas,BOT,Valtteri,Bottas,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,21,0,2026,20,Las Vegas Grand Prix,2026-11-21
+stroll,STR,Lance,Stroll,aston_martin,Aston Martin,,,Unknown,,0,,0,22,0,2026,20,Las Vegas Grand Prix,2026-11-21
+antonelli,ANT,Andrea Kimi,Antonelli,mercedes,Mercedes,,,Unknown,,0,,292,1,8,2026,21,Qatar Grand Prix,2026-11-29
+russell,RUS,George,Russell,mercedes,Mercedes,,,Unknown,,0,,211,2,2,2026,21,Qatar Grand Prix,2026-11-29
+hamilton,HAM,Lewis,Hamilton,ferrari,Ferrari,,,Unknown,,0,,191,3,1,2026,21,Qatar Grand Prix,2026-11-29
+norris,NOR,Lando,Norris,mclaren,McLaren,,,Unknown,,0,,186,4,2,2026,21,Qatar Grand Prix,2026-11-29
+leclerc,LEC,Charles,Leclerc,ferrari,Ferrari,,,Unknown,,0,,167,5,1,2026,21,Qatar Grand Prix,2026-11-29
+max_verstappen,VER,Max,Verstappen,red_bull,Red Bull,,,Unknown,,0,,145,6,0,2026,21,Qatar Grand Prix,2026-11-29
+piastri,PIA,Oscar,Piastri,mclaren,McLaren,,,Unknown,,0,,120,7,0,2026,21,Qatar Grand Prix,2026-11-29
+hadjar,HAD,Isack,Hadjar,red_bull,Red Bull,,,Unknown,,0,,71,8,0,2026,21,Qatar Grand Prix,2026-11-29
+lawson,LAW,Liam,Lawson,rb,RB F1 Team,,,Unknown,,0,,59,9,0,2026,21,Qatar Grand Prix,2026-11-29
+gasly,GAS,Pierre,Gasly,alpine,Alpine F1 Team,,,Unknown,,0,,41,10,0,2026,21,Qatar Grand Prix,2026-11-29
+arvid_lindblad,LIN,Arvid,Lindblad,rb,RB F1 Team,,,Unknown,,0,,31,11,0,2026,21,Qatar Grand Prix,2026-11-29
+colapinto,COL,Franco,Colapinto,alpine,Alpine F1 Team,,,Unknown,,0,,27,12,0,2026,21,Qatar Grand Prix,2026-11-29
+bearman,BEA,Oliver,Bearman,haas,Haas F1 Team,,,Unknown,,0,,18,13,0,2026,21,Qatar Grand Prix,2026-11-29
+bortoleto,BOR,Gabriel,Bortoleto,audi,Audi,,,Unknown,,0,,12,14,0,2026,21,Qatar Grand Prix,2026-11-29
+hulkenberg,HUL,Nico,Hülkenberg,audi,Audi,,,Unknown,,0,,7,15,0,2026,21,Qatar Grand Prix,2026-11-29
+sainz,SAI,Carlos,Sainz,williams,Williams,,,Unknown,,0,,7,16,0,2026,21,Qatar Grand Prix,2026-11-29
+albon,ALB,Alexander,Albon,williams,Williams,,,Unknown,,0,,6,17,0,2026,21,Qatar Grand Prix,2026-11-29
+ocon,OCO,Esteban,Ocon,haas,Haas F1 Team,,,Unknown,,0,,3,18,0,2026,21,Qatar Grand Prix,2026-11-29
+alonso,ALO,Fernando,Alonso,aston_martin,Aston Martin,,,Unknown,,0,,3,19,0,2026,21,Qatar Grand Prix,2026-11-29
+perez,PER,Sergio,Pérez,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,20,0,2026,21,Qatar Grand Prix,2026-11-29
+bottas,BOT,Valtteri,Bottas,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,21,0,2026,21,Qatar Grand Prix,2026-11-29
+stroll,STR,Lance,Stroll,aston_martin,Aston Martin,,,Unknown,,0,,0,22,0,2026,21,Qatar Grand Prix,2026-11-29
+antonelli,ANT,Andrea Kimi,Antonelli,mercedes,Mercedes,,,Unknown,,0,,292,1,8,2026,22,Abu Dhabi Grand Prix,2026-12-06
+russell,RUS,George,Russell,mercedes,Mercedes,,,Unknown,,0,,211,2,2,2026,22,Abu Dhabi Grand Prix,2026-12-06
+hamilton,HAM,Lewis,Hamilton,ferrari,Ferrari,,,Unknown,,0,,191,3,1,2026,22,Abu Dhabi Grand Prix,2026-12-06
+norris,NOR,Lando,Norris,mclaren,McLaren,,,Unknown,,0,,186,4,2,2026,22,Abu Dhabi Grand Prix,2026-12-06
+leclerc,LEC,Charles,Leclerc,ferrari,Ferrari,,,Unknown,,0,,167,5,1,2026,22,Abu Dhabi Grand Prix,2026-12-06
+max_verstappen,VER,Max,Verstappen,red_bull,Red Bull,,,Unknown,,0,,145,6,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+piastri,PIA,Oscar,Piastri,mclaren,McLaren,,,Unknown,,0,,120,7,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+hadjar,HAD,Isack,Hadjar,red_bull,Red Bull,,,Unknown,,0,,71,8,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+lawson,LAW,Liam,Lawson,rb,RB F1 Team,,,Unknown,,0,,59,9,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+gasly,GAS,Pierre,Gasly,alpine,Alpine F1 Team,,,Unknown,,0,,41,10,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+arvid_lindblad,LIN,Arvid,Lindblad,rb,RB F1 Team,,,Unknown,,0,,31,11,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+colapinto,COL,Franco,Colapinto,alpine,Alpine F1 Team,,,Unknown,,0,,27,12,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+bearman,BEA,Oliver,Bearman,haas,Haas F1 Team,,,Unknown,,0,,18,13,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+bortoleto,BOR,Gabriel,Bortoleto,audi,Audi,,,Unknown,,0,,12,14,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+hulkenberg,HUL,Nico,Hülkenberg,audi,Audi,,,Unknown,,0,,7,15,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+sainz,SAI,Carlos,Sainz,williams,Williams,,,Unknown,,0,,7,16,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+albon,ALB,Alexander,Albon,williams,Williams,,,Unknown,,0,,6,17,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+ocon,OCO,Esteban,Ocon,haas,Haas F1 Team,,,Unknown,,0,,3,18,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+alonso,ALO,Fernando,Alonso,aston_martin,Aston Martin,,,Unknown,,0,,3,19,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+perez,PER,Sergio,Pérez,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,20,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+bottas,BOT,Valtteri,Bottas,cadillac,Cadillac F1 Team,,,Unknown,,0,,0,21,0,2026,22,Abu Dhabi Grand Prix,2026-12-06
+stroll,STR,Lance,Stroll,aston_martin,Aston Martin,,,Unknown,,0,,0,22,0,2026,22,Abu Dhabi Grand Prix,2026-12-06

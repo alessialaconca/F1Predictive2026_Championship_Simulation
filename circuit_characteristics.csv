@@ -1,0 +1,38 @@
+EventName,downforce,traction,braking,lateral,abrasion,longest_straight_m,full_throttle_pct,track_type
+Italian Grand Prix,1,3,5,1,2,1120,0.78,Permanent
+Las Vegas Grand Prix,1,4,4,1,1,1900,0.72,Street
+Azerbaijan Grand Prix,1,5,5,1,1,2220,0.65,Street
+Belgian Grand Prix,2,2,3,5,3,2000,0.7,Permanent
+Saudi Arabian Grand Prix,2,2,3,4,2,1000,0.72,Street
+Canadian Grand Prix,2,5,5,2,2,1064,0.62,Hybrid
+Austrian Grand Prix,2,4,4,3,2,870,0.7,Permanent
+Styrian Grand Prix,2,4,4,3,2,870,0.7,Permanent
+Sakhir Grand Prix,1,4,4,2,3,1090,0.75,Permanent
+Monaco Grand Prix,5,5,2,1,1,510,0.35,Street
+Singapore Grand Prix,5,5,4,2,2,800,0.48,Street
+Hungarian Grand Prix,5,4,3,3,2,790,0.55,Permanent
+Dutch Grand Prix,5,3,2,5,3,680,0.6,Permanent
+Mexico City Grand Prix,5,4,4,2,1,1200,0.6,Permanent
+Mexican Grand Prix,5,4,4,2,1,1200,0.6,Permanent
+British Grand Prix,3,2,2,5,4,1030,0.7,Permanent
+70th Anniversary Grand Prix,3,2,2,5,4,1030,0.7,Permanent
+Japanese Grand Prix,4,2,2,5,4,900,0.67,Permanent
+Spanish Grand Prix,4,3,3,4,4,1047,0.64,Permanent
+Barcelona Grand Prix,4,3,3,4,4,1047,0.64,Permanent
+Qatar Grand Prix,4,2,2,5,4,1068,0.68,Permanent
+Tuscan Grand Prix,4,2,2,5,3,1141,0.67,Permanent
+Bahrain Grand Prix,3,5,4,3,5,1090,0.64,Permanent
+Australian Grand Prix,3,3,3,3,2,850,0.68,Hybrid
+Chinese Grand Prix,3,3,4,4,3,1170,0.6,Permanent
+Miami Grand Prix,3,4,4,3,2,1280,0.63,Street
+Emilia Romagna Grand Prix,4,3,4,4,3,700,0.65,Permanent
+United States Grand Prix,4,3,3,4,3,1200,0.63,Permanent
+São Paulo Grand Prix,3,3,3,4,3,1000,0.65,Permanent
+Brazilian Grand Prix,3,3,3,4,3,1000,0.65,Permanent
+Abu Dhabi Grand Prix,3,4,3,3,2,1200,0.62,Permanent
+French Grand Prix,3,3,3,4,3,1800,0.65,Permanent
+Portuguese Grand Prix,3,3,3,4,3,969,0.65,Permanent
+Russian Grand Prix,3,4,4,3,2,1000,0.68,Permanent
+Turkish Grand Prix,4,3,3,5,3,1200,0.66,Permanent
+German Grand Prix,3,4,4,3,3,1000,0.65,Permanent
+Eifel Grand Prix,4,3,3,4,3,800,0.6,Permanent

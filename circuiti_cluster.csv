@@ -1,0 +1,24 @@
+,paese,circuito,stagione_fonte,cluster,giri,distanza_gara_km,lunghezza_circuito_km,compound_hard,compound_medium,compound_soft,cluster
+0,Australia,Albert Park Circuit,2026,0,58,306.124,5.278,C3,C4,C5,0
+1,Cina,Shanghai International Circuit,2026,1,56,305.066,5.451,C2,C3,C4,1
+2,Giappone,Suzuka Circuit,2026,1,53,307.471,5.807,C1,C2,C3,1
+3,Stati Uniti,Miami International Autodrome,2026,0,57,308.326,5.412,C3,C4,C5,0
+4,Canada,Circuit Gilles-Villeneuve,2026,3,70,305.27,4.361,C3,C4,C5,3
+5,Monaco,Circuit de Monaco,2026,2,78,260.286,3.337,C4,C5,C6,2
+6,Spagna,Circuit de Barcelona-Catalunya,2026,3,66,307.236,4.657,C2,C3,C4,3
+7,Austria,Red Bull Ring,2026,3,71,307.018,4.326,C3,C4,C5,3
+8,Regno Unito,Silverstone Circuit,2026,1,52,306.198,5.891,C1,C2,C3,1
+9,Belgio,Circuit de Spa-Francorchamps,2026,1,44,308.052,7.004,C2,C3,C4,1
+10,Ungheria,Hungaroring,2026,3,70,306.63,4.381,C3,C4,C5,3
+11,Paesi Bassi,Circuit Zandvoort,2026,3,72,306.587,4.259,C2,C3,C4,3
+12,Italia,Autodromo Nazionale Monza,2026,0,53,306.72,5.793,C3,C4,C5,0
+13,Spagna,Madring,2026,1,57,308.524,5.416,C2,C3,C4,1
+14,Bahrain,Bahrain International Circuit,2025,1,57,308.238,5.412,C1,C2,C3,1
+15,Azerbaigian,Baku City Circuit,2025,0,51,306.049,6.003,C4,C5,C6,0
+16,Singapore,Marina Bay Street Circuit,2025,0,62,306.143,4.94,C3,C4,C5,0
+17,Stati Uniti,Circuit of the Americas,2025,1,56,308.728,5.513,C1,C3,C4,1
+18,Messico,Autodromo Hermanos Rodriguez,2025,3,71,305.584,4.304,C2,C4,C5,3
+19,Brasile,Autodromo Jose Carlos Pace,2025,3,71,305.939,4.309,C2,C3,C4,3
+20,Stati Uniti,Las Vegas Strip Circuit,2025,0,50,309.958,6.201,C3,C4,C5,0
+21,Qatar,Lusail International Circuit,2025,1,57,308.611,5.419,C1,C2,C3,1
+22,Abu Dhabi,Yas Marina Circuit,2025,0,58,306.183,5.281,C3,C4,C5,0
