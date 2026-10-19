@@ -20,39 +20,39 @@ An end-to-end Machine Learning pipeline that frames Formula 1 race outcome predi
 
 ## 🧠 Machine Learning Architecture
 
-              ┌────────────────────────┐
-              │ FastF1 & Ergast API    │
-              │ Telemetry + Race Data  │
-              └───────────┬────────────┘
-                          │
-           ┌──────────────┴──────────────┐
-           ▼                             ▼
- ┌───────────────────┐         ┌───────────────────┐
- │  Circuit Profiler │         │ Feature Engineer  │
- │  • PCA + K-Means  │         │  • Pre-2018 Stats │
- │  • Pirelli Comps  │         │  • Rolling Form   │
- │  • Track DNA (K=4)│         │  • Time Decay     │
- └─────────┬─────────┘         └─────────┬─────────┘
-           │                             │
-           └──────────────┬──────────────┘
-                          │
-                          ▼
-              ┌────────────────────────┐
-              │   LGBMRanker Model     │
-              │ (LambdaMART Objective) │
-              │ Grouped by [Year, Rnd] │
-              └───────────┬────────────┘
-                          │
-                          ▼
+```
+             ┌────────────────────────┐
+             │ FastF1 & Ergast API    │
+             │ Telemetry + Race Data  │
+             └───────────┬────────────┘
+                         │
+            ┌────────────┴────────────┐
+            ▼                         ▼
+ ┌───────────────────┐     ┌───────────────────┐
+ │ Circuit Profiler  │     │ Feature Engineer  │
+ │ • PCA + K-Means   │     │ • Pre-2018 Stats  │
+ │ • Pirelli Comps   │     │ • Rolling Form    │
+ │ • Track DNA (K=4) │     │ • Time Decay      │
+ └─────────┬─────────┘     └─────────┬─────────┘
+           │                         │
+           └─────────────┬───────────┘
+                         │
+                         ▼
+             ┌────────────────────────┐
+             │   LGBMRanker Model     │
+             │ (LambdaMART Objective) │
+             │ Grouped by [Year, Rnd] │
+             └───────────┬────────────┘
+                         │
+                         ▼
         ┌────────────────────────────────────┐
-        │   Sequential Walk-Forward Engine   │
-        │   1. Predict Grand Prix Grid       │
-        │   2. Distribute FIA Points (25..1) │
-        │   3. Propagate State & Standings   │
-        │   4. Advance to Next Round         │
+        │    Sequential Walk-Forward Engine  │
+        │    1. Predict Grand Prix Grid      │
+        │    2. Distribute FIA Points (25..1)│
+        │    3. Propagate State & Standings  │
+        │    4. Advance to Next Round        │
         └────────────────────────────────────┘
-
-
+```
 ---
 
 ## 🔬 Modeling Strategy
