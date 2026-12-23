@@ -1,2 +1,10 @@
+# FastF1 cache
 cache/
-f1-race-replay/.DS_Store
+
+# macOS
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/

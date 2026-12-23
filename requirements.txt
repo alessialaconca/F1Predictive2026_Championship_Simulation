@@ -1,0 +1,12 @@
+fastf1
+ipython
+jinja2
+jupyter
+lightgbm
+matplotlib
+numpy
+pandas
+plotly
+scikit-learn
+seaborn
+timple

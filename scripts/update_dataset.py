@@ -27,8 +27,8 @@ import fastf1
 from fastf1.ergast import Ergast
 
 CACHE_DIR = 'cache'
-DATASET_PATH = 'f1_dataset_2018_hungary_2026.csv'
-BACKUP_PATH = 'f1_dataset_2018_hungary_2026.csv.bak'
+DATASET_PATH = 'data/f1_dataset_2018_hungary_2026.csv'
+BACKUP_PATH = 'data/f1_dataset_2018_hungary_2026.csv.bak'
 REQUEST_DELAY_SECONDS = 1.0
 MAX_RETRIES = 5
 

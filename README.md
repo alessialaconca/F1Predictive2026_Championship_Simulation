@@ -1,107 +1,177 @@
 # 🏎️ F1 Predictive Analytics & 2026 Championship Simulation
 
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![LightGBM](https://img.shields.io/badge/Model-LGBMRanker%20(LambdaMART)-green.svg)](https://lightgbm.readthedocs.io/)
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
+[![LightGBM](https://img.shields.io/badge/Model-LGBMRanker%20(LambdaRank)-green.svg)](https://lightgbm.readthedocs.io/)
 [![FastF1](https://img.shields.io/badge/Data-FastF1%20%2B%20Ergast%20API-orange.svg)](https://github.com/theOehrly/Fast-F1)
 
-An end-to-end Machine Learning pipeline that frames Formula 1 race outcome prediction as a **Learning-to-Rank (LTR)** problem. Built on historical telemetry and race data (2018–2026), it features track clustering, sample-bias mitigation for rookies, time-decay sample weighting, and an **autonomous walk-forward simulator** with closed-loop FIA point propagation for the 2026 season.
+> 🚧 **The 2026 season is over, but this project isn't finished.** The data stops at round 14 (Madrid), so rounds 15–22 are still the model's predictions, not real results, and they have not been compared with how the season actually ended.
+
+Can a model predict who wins a Grand Prix, and who takes the 2026 title? This project treats Formula 1 race prediction as a **Learning-to-Rank** problem: a LightGBM ranker is trained on race data from 2018 to round 14 of 2026 (Madrid), tested race by race, and then used to simulate the last eight rounds of the 2026 championship.
+
+**Main results**
+
+- In a race-by-race backtest, the previous version picked the winner in **27 of 38 races (71%)** across 2025 and the first 14 rounds of 2026. This figure is **probably too high** and is being recomputed: see [Limitations](#%EF%B8%8F-limitations).
+- In the same runs, all three versions of the simulation end with **Kimi Antonelli** as drivers' champion and **Mercedes** as constructors' champion.
+
+> The notebooks' comments and printed output are in Italian. They are saved with their outputs, so they can be read on GitHub without running anything.
 
 ---
 
-## ⚡ Key Highlights
+## 🧠 How It Works
 
-- **Learning-to-Rank Architecture**: Replaces naive regression/classification with `LGBMRanker` (LambdaRank objective grouped by race grid), accurately modeling F1 as a zero-sum relative ranking competition.
-- **Dynamic Walk-Forward Simulation**: Sequentially simulates future 2026 rounds (e.g., Baku, Madrid, Monza). Each simulated race awards real FIA points, updating rolling driver form and championship standings before predicting the next round.
-- **Cold-Start & Regulation Reset Modeling**: Handles massive aerodynamic/power unit resets (2022 ground effect & 2026 active aero) and rookie sample distortion (mitigating experience imbalance between veteran drivers and debutants like Kimi Antonelli).
-- **Circuit DNA Clustering ($K=4$)**: Unsupervised clustering (PCA + K-Means) classifying circuits by length, downforce requirements, race distances, and Pirelli tire compound allocations ($C_1$ to $C_6$).
-- **Telemetry Replay Module**: Submodule with FastF1 telemetry integration and 2D PySide/Arcade track replay.
-
----
-
-## 🧠 Machine Learning Architecture
-
+```text
+ FastF1 & Ergast API            Pirelli race previews
+ results, grid, standings       laps, length, compounds
+          │                               │
+          ▼                               ▼
+ Feature engineering            Circuit clustering
+ form, team, reliability        K-Means, K = 4
+          │                               │
+          └───────────────┬───────────────┘
+                          ▼
+              LGBMRanker (LambdaRank)
+                one group per race
+                          │
+            ┌─────────────┴─────────────┐
+            ▼                           ▼
+  Walk-forward evaluation     Simulation, rounds 15–22
+  2025 and 2026 races         predict → award points →
+                              update standings → repeat
 ```
-             ┌────────────────────────┐
-             │ FastF1 & Ergast API    │
-             │ Telemetry + Race Data  │
-             └───────────┬────────────┘
-                         │
-            ┌────────────┴────────────┐
-            ▼                         ▼
- ┌───────────────────┐     ┌───────────────────┐
- │ Circuit Profiler  │     │ Feature Engineer  │
- │ • PCA + K-Means   │     │ • Pre-2018 Stats  │
- │ • Pirelli Comps   │     │ • Rolling Form    │
- │ • Track DNA (K=4) │     │ • Time Decay      │
- └─────────┬─────────┘     └─────────┬─────────┘
-           │                         │
-           └─────────────┬───────────┘
-                         │
-                         ▼
-             ┌────────────────────────┐
-             │   LGBMRanker Model     │
-             │ (LambdaMART Objective) │
-             │ Grouped by [Year, Rnd] │
-             └───────────┬────────────┘
-                         │
-                         ▼
-        ┌────────────────────────────────────┐
-        │    Sequential Walk-Forward Engine  │
-        │    1. Predict Grand Prix Grid      │
-        │    2. Distribute FIA Points (25..1)│
-        │    3. Propagate State & Standings  │
-        │    4. Advance to Next Round        │
-        └────────────────────────────────────┘
-```
----
 
-## 🔬 Modeling Strategy
+### 1. Data
+The dataset has one row per driver per race (3,766 rows), with grid position, result, team and the championship situation *before* the race.
 
-### 1. Learning-to-Rank over Regression
-Traditional regression predicts arbitrary finishing numbers, ignoring the fact that only one driver can occupy P1, P2, etc. By grouping data by `(Year, Round)` and optimizing NDCG / pairwise ranking losses, the model learns relative intra-race dynamics.
+### 2. Circuit clustering
+23 circuits are grouped by number of laps, race distance, track length and tyre compounds, all taken from Pirelli's race previews. K-Means with K = 4 gives these groups (PCA is used to plot them):
 
-### 2. Time-Decay Sample Weighting
-F1 car performance evolves rapidly within and across seasons. Training instances are weighted using an exponential half-life decay function:
-$$\text{Weight} = \exp\left( -\frac{\Delta t}{\tau} \right)$$
-where $\tau$ is calibrated ($2.0 - 3.0$ years) so that recent performance reflects current constructor hierarchies while preserving historical driver racecraft patterns.
+| Cluster | Profile | Examples |
+|:---:|:---|:---|
+| 0 | Medium-long tracks, softer compounds | Monza, Baku, Singapore |
+| 1 | Long tracks, harder compounds | Silverstone, Suzuka, Spa |
+| 2 | Shortest track, most laps, softest compounds | Monaco |
+| 3 | Short tracks, many laps | Red Bull Ring, Hungaroring, Interlagos |
 
-### 3. Mitigating Rookie & Veteran Bias
-A driver with 200+ GP starts (e.g., Hamilton, Alonso) creates heavy historical bias compared to a rookie with under 20 starts (e.g., Antonelli). To prevent the model from assigning structural disadvantages to rookies:
-- Career totals are tracked via explicit pre-2018 history mappings.
-- Raw historical `driverId` overfitting is stripped in favor of rolling form metrics (`points_last_5_races`, `team_points_last_3_races`, `is_rookie_season`).
-- Regulation discontinuities (`is_new_regulations` for 2022 & 2026) act as performance levelers.
+### 3. Features
+- **Driver form:** recent points, average grid position over the last 3 races, gap to the teammate, average points at the circuit
+- **Championship:** points, position and wins before the race, reigning champion flag
+- **Team and reliability:** team points over the last 3 races, retirement rates
+- **Experience:** career race starts, including those before 2018
+
+`driverId` is left out of the model, because drivers with a long history would otherwise be favoured over newcomers such as Antonelli.
+
+### 4. Ranking model
+Only one driver can win a race, so drivers are ranked against each other within each race instead of being classified one at a time. The target has four levels: winner (3), podium (2), points (1), outside the points (0).
+
+Hyperparameters are chosen by random search over 30 combinations. For evaluation and final training, recent races count more: a race's weight halves every two years.
+
+$$w = 0.5^{\,\Delta t / 2}$$
+
+where $\Delta t$ is the age of the race in years.
+
+### 5. Championship simulation
+For each remaining round the model ranks the drivers, awards the points (25 to 1), updates standings and recent form, then moves on to the next race.
 
 ---
 
-## 🏁 Sample Simulation: Baku 2026 (Round 15)
+## 🏁 Results
 
-Example output from the sequential simulation engine:
+### Predicting the winner
 
-| Pos | Driver | Constructor | FIA Points | Notes |
-|:---:|:---|:---|:---:|:---|
-| **1** | L. Hamilton | Scuderia Ferrari | **25** | ★ Race Winner |
-| **2** | G. Russell | Mercedes AMG F1 | **18** | Podium |
-| **3** | O. Piastri | McLaren | **15** | Podium |
-| **4** | C. Leclerc | Scuderia Ferrari | **12** | Solid Team Points |
-| **5** | M. Verstappen | Red Bull Racing | **10** | Top 5 Finish |
-| **6** | K. Antonelli | Mercedes AMG F1 | **8** | Strong Rookie Points |
-| **7** | L. Norris | McLaren | **6** | Points finish |
-| **8** | A. Albon | Williams | **4** | Points finish |
+| Season | Races | Correct winners | Accuracy |
+|:---|:---:|:---:|:---:|
+| 2025 | 24 | 17 | 71% |
+| 2026 (rounds 1–14) | 14 | 10 | 71% |
+| **Total** | **38** | **27** | **71%** |
 
-*Standings and rolling constructor metrics are updated automatically before simulating Round 16.*
+These figures come from the previous run of notebook `03`, where hyperparameters are selected on 2022–2024. They are provisional, because tied scores were resolved in favour of the actual winner (see [Limitations](#%EF%B8%8F-limitations)).
+
+The variant in notebook `04` got 28 of 38 (74%) and had the same issue. So did notebook `05`, which reported 9 of 14 (64%) on 2026 and also tunes its hyperparameters on 2025–2026.
+
+### Simulated 2026 championship
+
+Final standings from the previous run of notebook `03`:
+
+| Pos | Driver | Team | Points | Wins |
+|:---:|:---|:---|:---:|:---:|
+| **1** | Kimi Antonelli | Mercedes | **389** | 9 |
+| **2** | Lewis Hamilton | Ferrari | **322** | 4 |
+| **3** | George Russell | Mercedes | **319** | 4 |
+| 4 | Charles Leclerc | Ferrari | 312 | 3 |
+| 5 | Max Verstappen | Red Bull | 268 | 0 |
+
+The order behind Antonelli changes between versions: notebook `04` puts Russell second with 319 points, notebook `05` puts Hamilton second with 346.
 
 ---
 
 ## 📁 Repository Structure
 
-```text
-├── f1_ranker_production_2026.ipynb   # Full production LGBMRanker & walk-forward engine
-├── f1_ranker_antonelli_wins.ipynb   # Simulation runs & Antonelli trajectory tests
-├── f1_ranker_tuned.ipynb            # Hyperparameter optimization & validation
-├── clusteeer.ipynb                  # Circuit DNA clustering (K-Means + PCA)
-├── circuit_characteristics.csv      # Track telemetry & aerodynamic profiles
-├── circuiti_cluster.csv             # Clustered track assignments
-├── f1_dataset_2018_hungary_2026.csv # Engineered dataset (2018 to mid-2026)
-├── future_races_2026.csv            # Calendar & metadata for remaining 2026 GPs
-├── f1-race-replay/                  # 2D interactive telemetry replay module
-└── choose_lfs.py                    # Git LFS management & cache isolation tool
+### `notebooks/` – the main project, in reading order
+
+| Notebook | Content |
+|:---|:---|
+| [`01_telemetry_exploration`](notebooks/01_telemetry_exploration.ipynb) | First look at FastF1 data: qualifying gaps, position changes, grid vs. result in Miami, speed maps |
+| [`02_circuit_clustering`](notebooks/02_circuit_clustering.ipynb) | Builds the circuit table and groups the tracks with K-Means |
+| [`03_ranker_evaluation_2025_2026`](notebooks/03_ranker_evaluation_2025_2026.ipynb) | **Start here.** Features, tuning, evaluation on 38 races and season simulation. Average points at the circuit are blended with current form (20/80) |
+| [`04_ranker_circuit_history_variant`](notebooks/04_ranker_circuit_history_variant.ipynb) | Same pipeline, using only the driver's past points at the circuit |
+| [`05_ranker_production_2026`](notebooks/05_ranker_production_2026.ipynb) | Version tuned on 2025–2026, with a round-by-round 2026 backtest and season simulation |
+
+### Other folders
+
+| Path | Content |
+|:---|:---|
+| `data/f1_dataset_2018_hungary_2026.csv` | Main dataset. Despite the name, it now runs to round 14 of 2026 (Madrid) |
+| `data/circuiti_cluster.csv` | Circuits with their cluster, produced by notebook `02` |
+| `assets/pirelli_previews/` | Pirelli race previews used as the source for the circuit table |
+| `scripts/update_dataset.py` | Adds newly completed races, sprint points included, to the main dataset |
+| `f1-race-replay/` | Reference to a separate race replay project; its code is not included here |
+| `requirements.txt` | Python libraries used |
+
+### `extra/` – earlier experiments and unused files
+
+| Path | Content |
+|:---|:---|
+| `notebooks/dataset_creation_and_classifier.ipynb` | Original dataset creation code (commented out) and first LightGBM classifier; the last cells are unfinished |
+| `notebooks/classifier_balanced.ipynb` | Classifier with balanced class weights |
+| `notebooks/ranker_baseline.ipynb` | First ranker, without tuning |
+| `notebooks/ranker_2026_only.ipynb` | Ranker trained on 2026 races only |
+| `notebooks/azerbaijan.ipynb` | Empty placeholder |
+| `data/` | Feature-enriched dataset, circuit characteristics, future race entries and a dataset backup, none of them used by the main notebooks |
+| `images/` | Duplicate image |
+
+---
+
+## 🚀 Getting Started
+
+Python 3.12 or later is required.
+
+```bash
+pip install -r requirements.txt
+jupyter lab
+```
+
+Notebooks use paths relative to their own folder. Notebook `01` downloads its data through FastF1; the others work from the files in the repository.
+
+To add new races to the dataset, run this from the repository root:
+
+```bash
+mkdir -p cache
+python scripts/update_dataset.py
+```
+
+---
+
+## ⚠️ Limitations
+
+- **Results still to be updated:** the figures in this README and the outputs saved in notebooks `03`–`05` come from before these corrections:
+  - *Tied scores:* rows were sorted by finishing position, so ties for first place went to the actual winner. Ties are now resolved by championship position before the race.
+  - *Recent form:* `points_last_5_races` mixed different drivers. It is now computed separately for each driver.
+  - *Team reliability:* `perc_mech_dnf_team` could include the teammate's retirement in the same race. It now uses earlier races only.
+- **Missing simulation inputs:** `team_points_last_3_races` and `total_career_races` are used in training but left empty in the simulation of future races.
+- **Small test set:** 38 races are few, so a difference of one or two correct winners between versions says little.
+- **Simplified simulation:** each race has a single predicted order. Retirements, sprint points and qualifying are not simulated, and prediction errors carry over to later rounds.
+- **Driver line-ups:** notebooks `03` and `04` correct the Lawson and Hadjar seats after Madrid, while notebook `05` keeps both at Red Bull.
+
+---
+
+*Unofficial project, not affiliated with Formula 1, the FIA or Pirelli. Pirelli images belong to their respective owners.*
