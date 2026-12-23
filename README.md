@@ -161,7 +161,7 @@ python scripts/update_dataset.py
 
 ---
 
-## ⚠️ Limitations
+## Work in progress 
 
 - **Results still to be updated:** the figures in this README and the outputs saved in notebooks `03`–`05` come from before these corrections:
   - *Tied scores:* rows were sorted by finishing position, so ties for first place went to the actual winner. Ties are now resolved by championship position before the race.
@@ -171,7 +171,3 @@ python scripts/update_dataset.py
 - **Small test set:** 38 races are few, so a difference of one or two correct winners between versions says little.
 - **Simplified simulation:** each race has a single predicted order. Retirements, sprint points and qualifying are not simulated, and prediction errors carry over to later rounds.
 - **Driver line-ups:** notebooks `03` and `04` correct the Lawson and Hadjar seats after Madrid, while notebook `05` keeps both at Red Bull.
-
----
-
-*Unofficial project, not affiliated with Formula 1, the FIA or Pirelli. Pirelli images belong to their respective owners.*
